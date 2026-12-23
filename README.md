@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey folks, I'm GreeceRomero
 
-<!--
-**GreeceRomero/GreeceRomero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Always be shipping. Programmer.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📍 Based in Florence, Italy
+- 🔭 Currently building a bot for personal use
+- 🔨 Building a notes app
+- 📚 Learning R and TypeScript
+- OCaml
+- R
+- Scala
+- Go & PostgreSQL
+- C & Linux
+- Java & Kotlin
+- testing
+- Linux
+- Python
